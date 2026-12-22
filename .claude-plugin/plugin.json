@@ -1,0 +1,14 @@
+{
+  "name": "onscreenanswers",
+  "version": "2.0.0",
+  "description": "Turn job requirements into tailored interview questions, rehearse your answers and compare feedback across attempts.",
+  "homepage": "https://onscreenanswers.com/plugins",
+  "author": {
+    "name": "Mika Heinonen",
+    "email": "support@onscreenanswers.com"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": "https://github.com/synthentica/onscreenanswers-plugin",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://onscreenanswers.com/?view=privacy"
+}
