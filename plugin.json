@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "onscreenanswers",
+  "version": "2.0.0",
+  "description": "Practice one interview question at a time, prepare for a specific role and compare two answers using concrete examples from your own experience.",
+  "author": {
+    "name": "Mika Heinonen",
+    "email": "support@onscreenanswers.com"
+  },
+  "homepage": "https://onscreenanswers.com/plugins",
+  "keywords": [
+    "interview",
+    "job search",
+    "practice"
+  ]
+}
